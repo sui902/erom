@@ -1,0 +1,113 @@
+@charset "utf-8";
+
+body {font-family: "Pretendard", sans-serif; font-size: 100%; line-height: 1.5; color: #000;}
+#wrap {overflow-x: hidden;}
+.inner {padding: 0 20px; max-width: 1400px; margin: 0 auto;}
+
+/* header */
+#header .inner {display: flex; justify-content: space-between; align-items: center; padding: 20px;}
+#header .inner .gnb {display: flex;}
+#header .inner .gnb > li {position: relative;}
+#header .inner .gnb > li > a {display: block; padding: 20px 40px; font-size: 20px; font-weight: 600;}
+#header .menu {border: none; background: transparent; cursor: pointer; display: none;}
+#header .gnb > li .depth2 {position: absolute; top: 60px; left: 50%; transform: translateX(-50%); z-index: 1; width: 200px; background: #fff; border-radius: 10px; box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.2); font-weight: 600; font-size: 18px; display: none; padding: 20px;}
+#header .gnb > li .depth2 li a {display: block; padding: 10px; transition: all 0.5s;}
+#header .gnb > li:hover > a {color: #004f4a;}
+#header .gnb > li:hover .depth2  {display: block;}
+#header .gnb > li .depth2 li a:hover {background: #004f4a; color: #fff; border-radius: 5px;}
+
+
+
+@media (max-width: 1100px) {
+    #header .gnb li {display: none;}
+    #header .menu {display: block;}
+    #header h1 img {width: 100px;}
+}
+@media (max-width: 550px) {
+    #header h1 img {width: 100px;}
+}
+
+/* visual */
+.visual {position: relative;}
+.visual video {width: 100%; height: 800px; object-fit: cover;}
+.visual .visual_txt {position: absolute; left: 0;top: 50%; transform: translateY(-50%);  width: 100%; text-align: center; color: #fff;}
+.visual .visual_txt h2 {font-size: 48px;}
+.visual .visual_txt p {font-size: 20px; margin-top: 30px;}
+.visual .visual_txt span {color: #90bd20;}
+
+@media (max-width: 1100px) {
+    .visual video {height: 600px;}
+    .visual .visual_txt h2 {font-size: 30px;}
+    .visual .visual_txt p {font-size: 16px;}
+}
+ 
+/* business */
+.business {text-align: center; padding: 200px 0;}
+.business .inner h2 {font-size: 48px;}
+.business .inner p { font-size: 20px; opacity: 0.5;}
+.business .inner .business_list {display: grid; grid-template-columns: repeat(4,1fr); margin-top: 100px;}
+.business .inner .business_list div {margin: 0 80px;}
+.business .inner .business_list div h3 {font-size: 24px; text-transform: uppercase; margin: 15px 0;}
+.business .inner .business_list div a {display: inline-block; background: url(../images/btn_more.svg) no-repeat right center; font-weight: 500; padding-right: 30px;}
+
+@media (max-width: 1100px) {
+    .business .inner .business_list {grid-template-columns: repeat(2,1fr);}
+    .business .inner .business_list div {margin: 0 40px;}
+    .business .inner h2 {font-size: 30px;}
+    .business .inner p {font-size: 16px;}
+}
+
+
+/* news */
+
+.news {background: #004f4a; padding: 200px 0;}
+.news .inner {display: grid; grid-template-columns: 40% 60%; color: #fff;}
+.news .inner .left h2 {font-size: 32px;}
+.news .inner .left p {opacity: 0.5; margin:10px 0 40px;}
+.news .inner .left a {display: inline-block; background: url(../images/btn_more.svg) no-repeat right center; font-weight: 500; padding-right: 30px;}
+.news .inner .right ul li {padding: 50px 0; border-top: 1px solid rgba(255, 255, 255, 0.2);}
+.news .inner .right ul li:last-child {border-bottom: 1px solid rgba(255, 255, 255, 0.2);}
+.news .inner .right ul li p {font-size: 18px; margin-bottom: 10px;}
+.news .inner .right ul li span {opacity: 0.5;}
+
+
+@media (max-width: 1100px) {
+    .news .inner {grid-template-columns: 1fr;}
+    .news {padding: 100px 0;}
+    .news .inner .left {margin-bottom: 60px;}
+    .news .inner .left h2 {font-size: 42px;}
+    .news .inner .right ul li {padding: 20px 0;}
+}
+
+
+
+/* company */
+
+.company {padding: 200px 0;}
+
+.company .inner .company_info {display: grid; grid-template-columns: repeat(3,1fr);}
+.company .inner .company_info li {padding: 50px 40px;}
+.company .inner .company_info li:nth-child(1) {background: #e7edd2;}
+.company .inner .company_info li:nth-child(2) {background: #f8facc;}
+.company .inner .company_info li:nth-child(3) {background: #d2ecea;}
+
+.company .inner .company_info li h3 {color: #004f4a; font-size: 24px;}
+.company .inner .company_info li p {margin: 30px 0; opacity: 0.5;}
+.company .inner .company_info li a {display: inline-block; background: url(../images/btn_more.svg) no-repeat right center; font-weight: 500; padding-right: 30px;}
+
+@media (max-width: 1100px) {
+.company {padding: 100px 0;}
+.company .inner .company_info li {padding: 30px 20px;}
+.company .inner .company_info {grid-template-columns: 1fr;}
+.company .inner .company_info li p {margin: 20px 0;}
+}
+
+/* footer */
+#footer {padding: 100px 0; background: #333; text-align: center; color: #fff;}
+.footer_logo {opacity: 0.5; margin-bottom: 20px;}
+.copy {opacity: 0.5; text-transform: capitalize;}
+
+@media (max-width: 1100px) {
+    #footer {padding: 50px 20px;}
+    #footer address {font-size: 15px;}
+}
